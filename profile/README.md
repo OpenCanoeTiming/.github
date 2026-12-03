@@ -42,4 +42,10 @@ TypeScript and Node.js for the server; React with Vite for the scoreboard, the p
 
 Contributions are welcome; please read the [Contributing Guide](https://github.com/OpenCanoeTiming/.github/blob/main/CONTRIBUTING.md) first.
 
+## Acknowledgments
+
+This project would not exist without **[Canoe123](https://www.siwidata.com/)**, the professional timing system developed by **Siwidata**. Canoe123 is the backbone of canoe slalom timing at events worldwide, from local club races to World Championships.
+
+We extend our gratitude to the Siwidata team for creating such a reliable and feature-rich timing solution, and for the protocol that makes these open-source extensions possible.
+
 Canoe123 is a separate product and not part of OpenCanoeTiming; these tools work alongside it.
