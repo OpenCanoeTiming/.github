@@ -2,7 +2,20 @@
 
 Open-source tools for canoe slalom races that work alongside Canoe123, the timing software used at races in Czechia. They take what the timing system knows and bring it to the people around the course: results boards for spectators and athletes, a penalty-check app for the people who check gate penalties, live results on the internet, and small utilities for organisers and timekeepers. Everything is MIT-licensed.
 
-> **Status: a rebuild is in progress.** The on-site server has been rebuilt as the one place that interprets Canoe123 data, under a written contract, and the scoreboard and penalty-check app have been rewritten to show what it delivers; the live results follow next. The `main` branches are work in progress and not released yet. Venues use the tagged releases of the previous, race-proven line (tag `legacy-2026` in each repository) until the new line is released for the spring 2027 season. Progress: [c123-server milestones](https://github.com/OpenCanoeTiming/c123-server/milestones). Design and contract: [c123-server `docs/arch`](https://github.com/OpenCanoeTiming/c123-server/tree/main/docs/arch).
+## Versions
+
+The current line is built around one written contract, with the server as the only place that interprets Canoe123 data. These versions work together:
+
+| Project | Current line | Legacy releases |
+|---------|--------------|-----------------|
+| [c123-server](https://github.com/OpenCanoeTiming/c123-server) | 2.x | up to [v0.12.2](https://github.com/OpenCanoeTiming/c123-server/releases/tag/v0.12.2) |
+| [c123-scoreboard](https://github.com/OpenCanoeTiming/c123-scoreboard) | 4.x | up to [v3.5.4](https://github.com/OpenCanoeTiming/c123-scoreboard/releases/tag/v3.5.4) |
+| [c123-penalty-check](https://github.com/OpenCanoeTiming/c123-penalty-check) | 2.x | up to [v1.6.0](https://github.com/OpenCanoeTiming/c123-penalty-check/releases/tag/v1.6.0) |
+| [c123-live-mini](https://github.com/OpenCanoeTiming/c123-live-mini) | 1.x | up to [v0.13.0](https://github.com/OpenCanoeTiming/c123-live-mini/releases/tag/v0.13.0) |
+
+Do not mix the two lines. The legacy releases work together with each other; they are the release tags linked above, and fixes to them go to the branch `legacy/2026` of each repository. The design and the contract of the current line are in [c123-server `docs/arch`](https://github.com/OpenCanoeTiming/c123-server/tree/main/docs/arch).
+
+The scoreboard and the penalty-check app are static web pages. Each release of the current line carries a zip of the files to serve from any static web server on the venue network; the server's installer does not include them.
 
 ## How the projects fit together
 
@@ -32,7 +45,7 @@ Each repository's README says how to run it.
 
 ## Where this is going
 
-The first goal is a release of the whole new line, live results included, for the spring 2027 season. After that, the tools follow what race days show. Kayak Cross support is a later goal and not part of the current rebuild.
+The tools follow what race days show. Kayak Cross support is a later goal.
 
 ## Technology
 
