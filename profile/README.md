@@ -13,9 +13,9 @@ The current line is built around one written contract, with the server as the on
 | [c123-penalty-check](https://github.com/OpenCanoeTiming/c123-penalty-check) | 2.x | up to [v1.6.0](https://github.com/OpenCanoeTiming/c123-penalty-check/releases/tag/v1.6.0) |
 | [c123-live-mini](https://github.com/OpenCanoeTiming/c123-live-mini) | 1.x | up to [v0.13.0](https://github.com/OpenCanoeTiming/c123-live-mini/releases/tag/v0.13.0) |
 
-Do not mix the two lines. The legacy releases work together with each other; each repository keeps them on the branch `legacy/2026` (tag `legacy-2026`), which takes fixes only. The design and the contract of the current line are in [c123-server `docs/arch`](https://github.com/OpenCanoeTiming/c123-server/tree/main/docs/arch).
+Do not mix the two lines. The legacy releases work together with each other; they are the release tags linked above, and fixes to them go to the branch `legacy/2026` of each repository. The design and the contract of the current line are in [c123-server `docs/arch`](https://github.com/OpenCanoeTiming/c123-server/tree/main/docs/arch).
 
-The scoreboard and the penalty-check app are static web pages. Each of their releases carries a zip of the files to serve from any static web server on the venue network; the server's installer does not include them.
+The scoreboard and the penalty-check app are static web pages. Each release of the current line carries a zip of the files to serve from any static web server on the venue network; the server's installer does not include them.
 
 ## How the projects fit together
 
